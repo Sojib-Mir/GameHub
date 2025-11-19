@@ -1,0 +1,202 @@
+[
+  {
+    "id": "1",
+    "title": "PUBG",
+    "coverPhoto": "https://i.ibb.co.com/G4q1KWH1/ahh07oc1b.webp",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+  {
+    "id": "2",
+    "title": "Call of Duty",
+    "coverPhoto": "https://i.ibb.co.com/wrjkCfm4/call-of-duty.webp",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/mobile",
+    "description": "COD Mobile brings iconic maps, weapons, and multiplayer modes from the Call of Duty franchise to your phone.",
+    "ratings": "4.6",
+    "developer": "Activision"
+  },
+  {
+    "id": "3",
+    "title": "Free Fire",
+    "coverPhoto": "https://i.ibb.co.com/V0p5GBDM/Free-Fire.png",
+    "category": "Battle Royale",
+    "downloadLink": "https://ff.garena.com/",
+    "description": "Free Fire is a survival shooter game with fast-paced 10-minute matches and intense combat.",
+    "ratings": "4.3",
+    "developer": "Garena"
+  },
+  {
+    "id": "4",
+    "title": "Valorant",
+    "coverPhoto": "https://i.ibb.co.com/fVFLSgqr/Valorant.png",
+    "category": "FPS",
+    "downloadLink": "https://playvalorant.com/",
+    "description": "Valorant combines tactical shooting with unique agent abilities to create a thrilling competitive experience.",
+    "ratings": "4.7",
+    "developer": "Riot Games"
+  },
+  {
+    "id": "5",
+    "title": "Clash of Clans",
+    "coverPhoto": "https://i.ibb.co.com/5WQG79jj/Clash-of-Clans.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashofclans/",
+    "description": "Build your village, train troops, and battle other players in this classic mobile strategy game.",
+    "ratings": "4.6",
+    "developer": "Supercell"
+  },
+  {
+    "id": "6",
+    "title": "Clash Royale",
+    "coverPhoto": "https://i.ibb.co.com/wNYkpp6C/Clash-Royale.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashroyale/",
+    "description": "Clash Royale is a real-time multiplayer game featuring your favorite Clash characters.",
+    "ratings": "4.5",
+    "developer": "Supercell"
+  },
+  {
+    "id": "7",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://i.ibb.co.com/Y7csRHk8/Genshin-Impact.png",
+    "category": "RPG",
+    "downloadLink": "https://genshin.hoyoverse.com/",
+    "description": "An open-world action RPG featuring elemental magic, beautiful landscapes, and engaging combat.",
+    "ratings": "4.8",
+    "developer": "HoYoverse"
+  },
+  {
+    "id": "8",
+    "title": "Apex Legends",
+    "coverPhoto": "https://i.ibb.co.com/gM75Y8kr/Apex-Legends.png",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.ea.com/games/apex-legends",
+    "description": "Apex Legends Mobile offers fast-paced squad-based battle royale action with unique heroes and abilities.",
+    "ratings": "4.4",
+    "developer": "EA Games"
+  },
+  {
+    "id": "9",
+    "title": "Minecraft",
+    "coverPhoto": "https://i.ibb.co.com/twVR6DMw/Minecraft.png",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Explore, build, and survive in a limitless blocky world full of creativity and adventure.",
+    "ratings": "4.7",
+    "developer": "Mojang"
+  },
+  {
+    "id": "10",
+    "title": "Among Us",
+    "coverPhoto": "https://i.ibb.co.com/230j7H22/Among-Us.png",
+    "category": "Party",
+    "downloadLink": "https://innersloth.com/gameAmongUs.php",
+    "description": "Work together to complete tasks—but beware the impostor among the crew!",
+    "ratings": "4.4",
+    "developer": "Innersloth"
+  },
+  {
+    "id": "11",
+    "title": "Fortnite",
+    "coverPhoto": "https://i.ibb.co.com/q3rS68VR/Fortnite.jpg",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.epicgames.com/fortnite/",
+    "description": "Fortnite offers creative building and intense battle royale gameplay on colorful maps.",
+    "ratings": "4.6",
+    "developer": "Epic Games"
+  },
+  {
+    "id": "12",
+    "title": "League of Legends",
+    "coverPhoto": "https://i.ibb.co.com/PnNwSh1/League-of-Legends-Wild-Rift.png",
+    "category": "MOBA",
+    "downloadLink": "https://wildrift.leagueoflegends.com/",
+    "description": "Wild Rift brings the League of Legends experience to mobile, with shorter, action-packed matches.",
+    "ratings": "4.5",
+    "developer": "Riot Games"
+  },
+  {
+    "id": "13",
+    "title": "Subway Surfers",
+    "coverPhoto": "https://i.ibb.co.com/VWmjpY4S/Subway-Surfers.jpg",
+    "category": "Arcade",
+    "downloadLink": "https://sybogames.com/",
+    "description": "Run, dodge, and jump across train tracks in this endless runner classic.",
+    "ratings": "4.6",
+    "developer": "SYBO Games"
+  },
+  {
+    "id": "14",
+    "title": "Temple Run 2",
+    "coverPhoto": "https://i.ibb.co.com/dwjLcD8T/Temple-Run-2.jpg",
+    "category": "Arcade",
+    "downloadLink": "https://imangistudios.com/",
+    "description": "Run for your life from evil monkeys in this fast-paced endless running game.",
+    "ratings": "4.4",
+    "developer": "Imangi Studios"
+  },
+  {
+    "id": "15",
+    "title": "Bang Bang",
+    "coverPhoto": "https://i.ibb.co.com/9kMt10mP/Bang-Bang.png",
+    "category": "MOBA",
+    "downloadLink": "https://m.mobilelegends.com/",
+    "description": "A fast-paced 5v5 MOBA with heroes, lanes, and action-packed battles.",
+    "ratings": "4.5",
+    "developer": "Moonton"
+  },
+  {
+    "id": "16",
+    "title": "FIFA Mobile",
+    "coverPhoto": "https://i.ibb.co.com/nscNyLqD/FIFA-Mobile.png",
+    "category": "Sports",
+    "downloadLink": "https://www.ea.com/games/fifa/fifa-mobile",
+    "description": "Build your dream team, play leagues, and enjoy realistic football action.",
+    "ratings": "4.3",
+    "developer": "EA Sports"
+  },
+  {
+    "id": "17",
+    "title": "Asphalt 9",
+    "coverPhoto": "https://i.ibb.co.com/Qv3s83pZ/Asphalt-9.jpg",
+    "category": "Racing",
+    "downloadLink": "https://asphaltlegends.com/",
+    "description": "Race across stunning locations with luxury cars in this arcade racing masterpiece.",
+    "ratings": "4.7",
+    "developer": "Gameloft"
+  },
+  {
+    "id": "18",
+    "title": "Candy Crush Saga",
+    "coverPhoto": "https://i.ibb.co.com/JjPY3DQ1/Candy-Crush-Saga.jpg",
+    "category": "Puzzle",
+    "downloadLink": "https://king.com/game/candycrush",
+    "description": "Match colorful candies and complete puzzles in this iconic casual game.",
+    "ratings": "4.5",
+    "developer": "King"
+  },
+  {
+    "id": "19",
+    "title": "Pokémon GO",
+    "coverPhoto": "https://i.ibb.co.com/2YfHHkPc/Pok-mon-GO.jpg",
+    "category": "Adventure",
+    "downloadLink": "https://pokemongolive.com/",
+    "description": "Explore the real world to catch Pokémon, battle, and trade with friends.",
+    "ratings": "4.4",
+    "developer": "Niantic"
+  },
+  {
+    "id": "20",
+    "title": "Roblox",
+    "coverPhoto": "https://i.ibb.co.com/Rk3yYz1c/Roblox.png",
+    "category": "Sandbox",
+    "downloadLink": "https://www.roblox.com/",
+    "description": "Create, play, and share games in an endless universe built by the community.",
+    "ratings": "4.6",
+    "developer": "Roblox Corporation"
+  }
+]

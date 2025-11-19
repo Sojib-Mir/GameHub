@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.menu a.active {
+  @apply bg-purple-900 text-white border border-[#2B7FFF];
+}
+
+body {
+  @apply bg-gradient-to-br from-[#0f172a] via-[#1e293b] to-[#334155] text-white;
+}
